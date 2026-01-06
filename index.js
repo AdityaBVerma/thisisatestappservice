@@ -8,7 +8,7 @@ app.use(express.json());
 
 // routes
 app.get("/", (req, res) => {
-  res.send("🚀 Express server is running on Node 20");
+  res.send("hello this is new change");
 });
 
 app.get("/health", (req, res) => {
